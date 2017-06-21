@@ -1,5 +1,5 @@
 Standard Login
-* TODO
+* The authorization process is delegated to a 3rd party library.
 
 Read Personal Profile
 * GET	**/v1/me**
